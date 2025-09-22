@@ -223,7 +223,7 @@ $(document).ready(function () {
     $ ('#cont,#cus-contact').on("focusout", function (){
         let v = $(this).val();
             if (v.length < 10) {
-                $(this).siblings('span').text("Menimum 10 degits are allowed!");
+                $(this).siblings('span').text("Minimum 10 digits are allowed!");
                 $(this).siblings('span').css("color", "red");
                 $(this).siblings('span').css("font-size", "14px");
                 
@@ -328,7 +328,7 @@ $(document).ready(function () {
     $ ('#cus-addno').on("focusout", function (){
         let v = $(this).val();
             if (v.length < 12) {
-                $(this).siblings('span').text("Menimum 12 degits are allowed!");
+                $(this).siblings('span').text("Minimum 12 digits are allowed!");
                 $(this).siblings('span').css("color", "red");
                 $(this).siblings('span').css("font-size", "14px");
                 
@@ -367,7 +367,7 @@ $(document).ready(function () {
     $ ('#cus-pincode').on("focusout", function (){
         let v = $(this).val();
             if (v.length < 6) {
-                $(this).siblings('span').text("Menimum 6 degits are allowed!");
+                $(this).siblings('span').text("Minimum 6 digits are allowed!");
                 $(this).siblings('span').css("color", "red");
                 $(this).siblings('span').css("font-size", "14px");
                 
