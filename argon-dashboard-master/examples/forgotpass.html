@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forgot Password</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+
+
+    /* Responsive tweaks */
+    /* @media (max-width: 992px) {
+      .fog-box {
+        padding: 20px;
+      }
+      .fro-img {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .fog-box {
+        text-align: center;
+      }
+      h1 {
+        font-size: 24px;
+      }
+      h4 {
+        font-size: 18px;
+      }
+      .btn-xl {
+        width: 100%;
+      }
+    } */
+
+
+    .main-box {
+      height: 100vh;
+      display: flex;
+      background: url(https://images.unsplash.com/photo-1653821355692-03666613499f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGV2ZW50JTIwcGxhbm5pbmd8ZW58MHx8MHx8fDA%3D0)no-repeat center center/cover;
+    }
+
+    .main-box::before {
+      content: "";
+      background-color: black;
+      opacity: 0.5;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .input-box {
+      border-radius: 10px;
+      backdrop-filter: blur(10px);
+
+    }
+
+    h3{
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      padding-top: 10%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar stays at the top -->
+  <!-- <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+    
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <div class="dropdown-menu">
+            <a class="dropdown-item" href="#">Action</a>
+            <a class="dropdown-item" href="#">Another action</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#">Something else here</a>
+          </div>
+        </li>
+        
+      </ul>
+    </div>
+  </nav> -->
+
+  <!-- Background section with centered box -->
+
+
+
+  <div class="container-fluid main-box align-items-center justify-content-center">
+    <div class="row col-lg-6 col-md-12 align-items-center justify-content-center">
+      <div class="col-lg-7 col-md-12 text-left text-white input-box" style="border: 1px solid;">
+        <h3>Reset Your Password</h3>
+        <hr>
+        <p>Enter your email and we'll send a link to reset your password</p>
+        <form>
+          <div class="pt-3">
+            <label for="email" class="form-control-label sr-only">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+          <div class="pt-4">
+            <button class="btn btn-primary btn-ml btn-block" type="submit">Send email</button>
+          </div>
+          <hr>
+      <p class="pt-2 text-white text-center">Back to <a href="#!">Log In</a></p>
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- <div class="col-lg-6 col-md-12 text-center">
+    <h4>Reset Your Password</h4>
+    <hr>
+    <p>Enter your email and we'll send a link to reset your password</p>
+    <form>
+      <div class="pt-3">
+        <label for="email" class="form-control-label sr-only">Email</label>
+        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+      </div>
+      <div class="pt-4">
+        <button class="btn btn-primary btn-xl btn-block" type="submit">Send email</button>
+      </div>
+      <hr>
+      <p class="pt-2 text-dark">Back to <a href="#!">Sign In</a></p>
+    </form>
+  </div>
+  </div>
+  </div> -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
+
+
+<!-- <body>
+  <div class="container-fluid main-box align-items-center justify-content-center">
+    <div class="row col-lg-6 col-md-12 align-items-center justify-content-center">
+      <div class="col-lg-7 col-md-12 text-left text-white input-box" style="border: 1px solid;">
+        <h1>Log in</h1>
+        <hr>
+        <form>
+          <div class="pt-2">
+            <label for="email" class="form-control-label text-left">Username or Email</label>
+            <input type="email" class="form-control" id="email" placeholder="" required>
+          </div>
+          <div class="pt-2">
+            <label for="email" class="form-control-label">Password </label>
+            <input type="password" class="form-control" id="email" placeholder="" required>
+          </div>
+          <div class="pl-4 pt-4">
+            <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+            <label for="email" class="form-control-label">Keep me looged in</label>
+          </div>
+          <div>
+            <div>
+              <button type="button" class="btn btn-primary btn-md  pl-4 pr-4 badge-pill text-center">Log in</button>
+            </div>
+          </div>
+          <hr>
+          <p class="text-white text-left pl-2"><a href="#!">Forget Password?</a></p>
+          <p class="text-white text-left pl-2">Already have an Account? <a href="#!">Sign In</a></p>
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+</body> -->
