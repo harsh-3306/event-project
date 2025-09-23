@@ -428,6 +428,4 @@ $(document).ready(function () {
             console.log("Validation failed, form not submitted");
         }
     });
-
-
 });
