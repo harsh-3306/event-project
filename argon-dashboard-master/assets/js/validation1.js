@@ -220,22 +220,22 @@ $(document).ready(function () {
         }
     });
 
-    $ ('#cont,#cus-contact').on("focusout", function (){
+    $('#cont,#cus-contact').on("focusout", function () {
         let v = $(this).val();
-            if (v.length < 10) {
-                $(this).siblings('span').text("Minimum 10 digits are allowed!");
-                $(this).siblings('span').css("color", "red");
-                $(this).siblings('span').css("font-size", "14px");
-                
-            }
+        if (v.length < 10) {
+            $(this).siblings('span').text("Minimum 10 digits are allowed!");
+            $(this).siblings('span').css("color", "red");
+            $(this).siblings('span').css("font-size", "14px");
+
+        }
     });
 
-    $ ('#cont,#cus-contact').on("focus", function (){
+    $('#cont,#cus-contact').on("focus", function () {
         let v = $(this).val();
-            if (v.length < 10) {
-                $(this).siblings('span').text("");
-            }
-    });     
+        if (v.length < 10) {
+            $(this).siblings('span').text("");
+        }
+    });
 
 
 
@@ -325,29 +325,29 @@ $(document).ready(function () {
         }
     });
 
-    $ ('#cus-addno').on("focusout", function (){
+    $('#cus-addno').on("focusout", function () {
         let v = $(this).val();
-            if (v.length < 12) {
-                $(this).siblings('span').text("Minimum 12 digits are allowed!");
-                $(this).siblings('span').css("color", "red");
-                $(this).siblings('span').css("font-size", "14px");
-                
-            }
+        if (v.length < 12) {
+            $(this).siblings('span').text("Minimum 12 digits are allowed!");
+            $(this).siblings('span').css("color", "red");
+            $(this).siblings('span').css("font-size", "14px");
+
+        }
     });
 
-    $ ('#cus-addno').on("focus", function (){
+    $('#cus-addno').on("focus", function () {
         let v = $(this).val();
-            if (v.length < 12) {
-                $(this).siblings('span').text("");
-            }
-    });        
+        if (v.length < 12) {
+            $(this).siblings('span').text("");
+        }
+    });
 
     // pincode || only 6 digit
 
     $('#cus-pincode').on('keydown', function (e) {
         let ch = e.which
-        
-       
+
+
         $(this).siblings('span').text("");
 
         if (!(ch >= 48 && ch <= 57 || ch >= 96 && ch <= 105 || ch == 8 || ch == 9 || ch == 37 || ch == 38 || ch == 39 || ch == 40)) {
@@ -362,26 +362,26 @@ $(document).ready(function () {
             $(this).siblings('span').css("font-size", "14px");
             return false;
         }
-     });  
-
-    $ ('#cus-pincode').on("focusout", function (){
-        let v = $(this).val();
-            if (v.length < 6) {
-                $(this).siblings('span').text("Minimum 6 digits are allowed!");
-                $(this).siblings('span').css("color", "red");
-                $(this).siblings('span').css("font-size", "14px");
-                
-            }
     });
 
-    $ ('#cus-pincode').on("focus", function (){
+    $('#cus-pincode').on("focusout", function () {
         let v = $(this).val();
-            if (v.length < 6) {
-                $(this).siblings('span').text("");
-            }
+        if (v.length < 6) {
+            $(this).siblings('span').text("Minimum 6 digits are allowed!");
+            $(this).siblings('span').css("color", "red");
+            $(this).siblings('span').css("font-size", "14px");
+
+        }
     });
-     
-   
+
+    $('#cus-pincode').on("focus", function () {
+        let v = $(this).val();
+        if (v.length < 6) {
+            $(this).siblings('span').text("");
+        }
+    });
+
+
 
 
     // Common submit validation
@@ -405,11 +405,10 @@ $(document).ready(function () {
                 // isValid = false;
             }
 
-            else if (errorSpan.text("*Only alphabets and space allowed!") || errorSpan.text("*Only digits are allowed!") || errorSpan.text("*Maximum 10 digits are allowed!") || errorSpan.text("*Maximum 12 digits are allowed!") || errorSpan.text("*Maximum 6 digits are allowed!"))
-                {
-                    errorSpan.text("");
-                    isValid = false;
-                }
+            else if (errorSpan.text("*Only alphabets and space allowed!") || errorSpan.text("*Only digits are allowed!") || errorSpan.text("*Maximum 10 digits are allowed!") || errorSpan.text("*Maximum 12 digits are allowed!") || errorSpan.text("*Maximum 6 digits are allowed!")) {
+                errorSpan.text("");
+                isValid = false;
+            }
 
             // else {
             //     $(this).css({
@@ -428,4 +427,8 @@ $(document).ready(function () {
             console.log("Validation failed, form not submitted");
         }
     });
+
+    $("#search-show").click(function () {
+                $("#search-hide").slideToggle();
+            });     
 });

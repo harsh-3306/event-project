@@ -32,6 +32,8 @@
     <!-- CSS Files -->
     <link href="../assets/css/argon-dashboard.css?v=1.1.2" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- validation js file link-->
+     <script src="../assets/js/validation1.js" type="module"></script>
 </head>
 
 <body class="">
@@ -285,14 +287,14 @@
 
 
                     <div
-                        class="header bg-primary text-white d-flex justify-content-between align-items-center flex-wrap">
+                        class="header bg-primary text-white d-flex justify-content-between align-items-center flex-wrap" id="search-show">
                         <h4 class="pt-2 pl-3 text-white" style="font-size: 20px;">Feedback Form</h4>
                         <a href="..//examples/feedbackadd.html" class=" btn-info btn-sm mr-2"
                             style="border-radius: 0px; font-size: 13px;"><i class="bi bi-plus-lg pr-1"></i>Add New</a>
                     </div>
 
                     <!-- Search Form -->
-                    <div class="card-body border-bottom">
+                    <div class="card-body border-bottom" id="search-hide">
                         <form class="row">
                             <div class="col-md-4">
                                 <label for="validatio"> Feedback_id</label>
