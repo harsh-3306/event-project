@@ -154,7 +154,7 @@ $(document).ready(function () {
             $(this).siblings('span').css("color", "red");
             $(this).siblings('span').css("font-size", "14px");
             return false;
-        }
+        } 
 
         // Block space at beginning
         if (ch == 32 && pos === 0) {
